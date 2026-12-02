@@ -1,0 +1,30 @@
+{
+  "name": "Karteikarten Palliativpflege (Fragenkataloge)",
+  "short_name": "Palliativpflege",
+  "description": "Multiple-Choice-Karteikarten zu den Fragenkatalogen Palliativpflege (Atemnot, Ernährung, Mundtrockenheit, Obstipation, Pruritus, Übelkeit, S3-Leitlinie, Versterben), GP 11 · LE 16 LS 2 (BWK Berlin)",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f9",
+  "theme_color": "#1F4E79",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
