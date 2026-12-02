@@ -1,5 +1,5 @@
 // Offline-Speicher der Karteikarten. Bei Änderungen an den Karten VERSION erhöhen.
-const VERSION = 'fk-palliativ-v1';
+const VERSION = 'fk-palliativ-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
